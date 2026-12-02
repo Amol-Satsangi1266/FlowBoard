@@ -19,3 +19,4 @@ A modern, high-performance project management dashboard built with React, Vite, 
    ```bash
    git clone [https://github.com/Amol-Satsangi1266/FlowBoard.git](https://github.com/Amol-Satsangi1266/FlowBoard.git)
 
+Created by Amol Satsangi
